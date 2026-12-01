@@ -1,0 +1,156 @@
+{
+ "cfg": {
+  "wa": "50500000000",
+  "email": "contacto@nexora.com",
+  "fb": "https://facebook.com/",
+  "hours": "Lunes a viernes 8:00–18:00\nSábados 8:00–12:00",
+  "heroT": "Soluciones tecnológicas que impulsan tu empresa",
+  "heroS": "Automatización, sistemas, inteligencia de negocios y herramientas digitales a la medida de tu negocio.",
+  "about": "NEXORA Business Solutions es una plataforma corporativa de soluciones tecnológicas y empresariales. Desarrollamos herramientas digitales y servicios personalizados que simplifican la operación, mejoran la toma de decisiones y hacen crecer a las empresas.",
+  "mission": "Entregar soluciones tecnológicas confiables que optimicen los procesos y resultados de nuestros clientes.",
+  "vision": "Ser la plataforma de referencia en soluciones digitales y empresariales de la región.",
+  "philosophy": "Entender primero el negocio, construir después la tecnología. Resultados medibles, comunicación clara.",
+  "values": "Integridad\nPrecisión\nInnovación\nCompromiso\nCalidad",
+  "approach": "Combinamos conocimiento financiero, análisis de datos y desarrollo de software para crear sistemas útiles, escalables y fáciles de usar.",
+  "hash": ""
+ },
+ "svcs": [
+  {
+   "icon": "⚙️",
+   "title": "Automatización empresarial",
+   "items": "Excel avanzado y VBA\nAutomatización con Python y VBS\nAutomatización de reportes y procesos"
+  },
+  {
+   "icon": "🧩",
+   "title": "Desarrollo de sistemas",
+   "items": "Aplicaciones web personalizadas\nSistemas administrativos y contables\nGestión de inventarios, ventas y producción"
+  },
+  {
+   "icon": "📊",
+   "title": "Inteligencia de negocios",
+   "items": "Dashboards empresariales\nPower BI y visualización de datos\nIndicadores KPI y reportes gerenciales"
+  },
+  {
+   "icon": "💼",
+   "title": "Finanzas y contabilidad",
+   "items": "Control financiero\nConciliaciones y cuadre de caja\nCostos, presupuestos y proyecciones\nHerramientas contables"
+  },
+  {
+   "icon": "🔬",
+   "title": "Análisis de datos",
+   "items": "Procesamiento y transformación de datos\nAnálisis estadístico\nModelos predictivos\nInformes técnicos"
+  }
+ ],
+ "prods": [
+  {
+   "name": "Control Excel Pro",
+   "cat": "Sistemas Excel y VBA",
+   "img": "",
+   "desc": "Sistema en Excel con macros para control operativo.",
+   "feat": "Macros VBA\nReportes automáticos\nRespaldo de datos",
+   "spec": "Excel 2016+\nWindows\nSoporte incluido",
+   "price": "$120",
+   "demo": ""
+  },
+  {
+   "name": "WebStock",
+   "cat": "Aplicaciones web",
+   "img": "",
+   "desc": "Aplicación web para inventarios en la nube.",
+   "feat": "Multiusuario\nAlertas de stock\nExportación PDF/Excel",
+   "spec": "HTML/JS + API\nCualquier navegador",
+   "price": "$300",
+   "demo": ""
+  },
+  {
+   "name": "NexAdmin",
+   "cat": "Sistemas administrativos",
+   "img": "",
+   "desc": "Sistema administrativo y contable integral.",
+   "feat": "Facturación\nCuentas por cobrar\nRoles de usuario",
+   "spec": "Base de datos local o nube",
+   "price": "$450",
+   "demo": ""
+  },
+  {
+   "name": "FinTools Suite",
+   "cat": "Herramientas financieras",
+   "img": "",
+   "desc": "Conciliaciones, cuadre de caja y presupuestos.",
+   "feat": "Conciliación bancaria\nFlujo de caja\nProyecciones",
+   "spec": "Excel/Power Query",
+   "price": "$180",
+   "demo": ""
+  },
+  {
+   "name": "KPI Dashboard",
+   "cat": "Dashboards y reportes",
+   "img": "",
+   "desc": "Dashboard gerencial con indicadores clave.",
+   "feat": "KPIs en tiempo real\nFiltros dinámicos\nVista móvil",
+   "spec": "Power BI / Excel",
+   "price": "$220",
+   "demo": ""
+  },
+  {
+   "name": "Plantillas Pyme",
+   "cat": "Plantillas empresariales",
+   "img": "",
+   "desc": "Pack de plantillas contables y administrativas.",
+   "feat": "25 plantillas\nEditables\nActualizaciones",
+   "spec": "Excel/Word",
+   "price": "$45",
+   "demo": ""
+  }
+ ],
+ "projs": [
+  {
+   "title": "Sistema de gestión comercial",
+   "cat": "Sistemas de gestión",
+   "img": "",
+   "desc": "Control de ventas, clientes e inventario para una distribuidora.",
+   "tech": "Excel, VBA, SQL",
+   "feat": "Facturación\nInventario\nReportes"
+  },
+  {
+   "title": "Automatización de reportes",
+   "cat": "Automatizaciones",
+   "img": "",
+   "desc": "Reportes diarios generados sin intervención manual.",
+   "tech": "Python, VBS",
+   "feat": "Extracción de datos\nEnvío por correo"
+  },
+  {
+   "title": "Dashboard de ventas",
+   "cat": "Dashboards",
+   "img": "",
+   "desc": "Panel ejecutivo con ventas por región y vendedor.",
+   "tech": "Power BI, DAX",
+   "feat": "KPIs\nFiltros\nAlertas"
+  },
+  {
+   "title": "Portal web corporativo",
+   "cat": "Aplicaciones web",
+   "img": "",
+   "desc": "Aplicación web con panel de clientes.",
+   "tech": "HTML, CSS, JS",
+   "feat": "Login\nPanel\nSolicitudes"
+  },
+  {
+   "title": "Modelo financiero 5 años",
+   "cat": "Modelos financieros",
+   "img": "",
+   "desc": "Proyecciones y escenarios para evaluación de inversión.",
+   "tech": "Excel",
+   "feat": "Escenarios\nVAN/TIR"
+  },
+  {
+   "title": "Análisis predictivo de demanda",
+   "cat": "Análisis de datos",
+   "img": "",
+   "desc": "Modelo para anticipar demanda mensual.",
+   "tech": "Python, pandas",
+   "feat": "Limpieza\nPronóstico\nInforme"
+  }
+ ]
+}
